@@ -1,0 +1,117 @@
+EXECUTING: C:\Users\V SUCHET\AppData\Local\Android\Sdk\build-tools\36.0.0\aapt.exe dump badging D:\micro-project 1\app\build\outputs\apk\debug\app-debug.apk
+CURRENT_WORKING_DIRECTORY: D:\micro-project 1
+START_TIME: 2026-12-11 18:50:19.330
+START_TIME-NANOS: 2026-12-11 18:50:19.330587000
+ENVIRONMENT:
+
+*****************************************
+STDOUT/STDERR BELOW
+===================
+package: name='com.example.smarttaskmanager' versionCode='1' versionName='1.0' platformBuildVersionName='17' platformBuildVersionCode='37' compileSdkVersion='37' compileSdkVersionCodename='17'
+sdkVersion:'26'
+targetSdkVersion:'36'
+uses-permission: name='android.permission.POST_NOTIFICATIONS'
+uses-permission: name='android.permission.SCHEDULE_EXACT_ALARM'
+uses-permission: name='android.permission.RECEIVE_BOOT_COMPLETED'
+uses-permission: name='com.example.smarttaskmanager.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION'
+application-label:'Smart Task Manager'
+application-label-af:'Smart Task Manager'
+application-label-am:'Smart Task Manager'
+application-label-ar:'Smart Task Manager'
+application-label-as:'Smart Task Manager'
+application-label-az:'Smart Task Manager'
+application-label-be:'Smart Task Manager'
+application-label-bg:'Smart Task Manager'
+application-label-bn:'Smart Task Manager'
+application-label-bs:'Smart Task Manager'
+application-label-ca:'Smart Task Manager'
+application-label-cs:'Smart Task Manager'
+application-label-da:'Smart Task Manager'
+application-label-de:'Smart Task Manager'
+application-label-el:'Smart Task Manager'
+application-label-en-AU:'Smart Task Manager'
+application-label-en-CA:'Smart Task Manager'
+application-label-en-GB:'Smart Task Manager'
+application-label-en-IN:'Smart Task Manager'
+application-label-en-XC:'Smart Task Manager'
+application-label-es:'Smart Task Manager'
+application-label-es-419:'Smart Task Manager'
+application-label-es-US:'Smart Task Manager'
+application-label-et:'Smart Task Manager'
+application-label-eu:'Smart Task Manager'
+application-label-fa:'Smart Task Manager'
+application-label-fi:'Smart Task Manager'
+application-label-fr:'Smart Task Manager'
+application-label-fr-CA:'Smart Task Manager'
+application-label-gl:'Smart Task Manager'
+application-label-gu:'Smart Task Manager'
+application-label-hi:'Smart Task Manager'
+application-label-hr:'Smart Task Manager'
+application-label-hu:'Smart Task Manager'
+application-label-hy:'Smart Task Manager'
+application-label-in:'Smart Task Manager'
+application-label-is:'Smart Task Manager'
+application-label-it:'Smart Task Manager'
+application-label-iw:'Smart Task Manager'
+application-label-ja:'Smart Task Manager'
+application-label-ka:'Smart Task Manager'
+application-label-kk:'Smart Task Manager'
+application-label-km:'Smart Task Manager'
+application-label-kn:'Smart Task Manager'
+application-label-ko:'Smart Task Manager'
+application-label-ky:'Smart Task Manager'
+application-label-lo:'Smart Task Manager'
+application-label-lt:'Smart Task Manager'
+application-label-lv:'Smart Task Manager'
+application-label-mk:'Smart Task Manager'
+application-label-ml:'Smart Task Manager'
+application-label-mn:'Smart Task Manager'
+application-label-mr:'Smart Task Manager'
+application-label-ms:'Smart Task Manager'
+application-label-my:'Smart Task Manager'
+application-label-nb:'Smart Task Manager'
+application-label-ne:'Smart Task Manager'
+application-label-nl:'Smart Task Manager'
+application-label-or:'Smart Task Manager'
+application-label-pa:'Smart Task Manager'
+application-label-pl:'Smart Task Manager'
+application-label-pt:'Smart Task Manager'
+application-label-pt-BR:'Smart Task Manager'
+application-label-pt-PT:'Smart Task Manager'
+application-label-ro:'Smart Task Manager'
+application-label-ru:'Smart Task Manager'
+application-label-si:'Smart Task Manager'
+application-label-sk:'Smart Task Manager'
+application-label-sl:'Smart Task Manager'
+application-label-sq:'Smart Task Manager'
+application-label-sr:'Smart Task Manager'
+application-label-sr-Latn:'Smart Task Manager'
+application-label-sv:'Smart Task Manager'
+application-label-sw:'Smart Task Manager'
+application-label-ta:'Smart Task Manager'
+application-label-te:'Smart Task Manager'
+application-label-th:'Smart Task Manager'
+application-label-tl:'Smart Task Manager'
+application-label-tr:'Smart Task Manager'
+application-label-uk:'Smart Task Manager'
+application-label-ur:'Smart Task Manager'
+application-label-uz:'Smart Task Manager'
+application-label-vi:'Smart Task Manager'
+application-label-zh-CN:'Smart Task Manager'
+application-lab12-11 18:50:19.510 20724 27424 W ResourceType: No known package when getting value for resource number 0x01080093
+12-11 18:50:19.511 20724 27424 W ResourceType: No known package when getting value for resource number 0x01080093
+12-11 18:50:19.511 20724 27424 W ResourceType: No known package when getting value for resource number 0x01080093
+12-11 18:50:19.512 20724 27424 W ResourceType: No known package when getting value for resource number 0x01080093
+12-11 18:50:19.512 20724 27424 W ResourceType: No known package when getting value for resource number 0x01080093
+12-11 18:50:19.512 20724 27424 W ResourceType: No known package when getting value for resource number 0x01080093
+12-11 18:50:19.512 20724 27424 W ResourceType: No known package when getting value for resource number 0x01080093
+12-11 18:50:19.513 20724 27424 W ResourceType: No known package when getting value for resource number 0x01080093
+AndroidManifest.xml:21: error: ERROR getting 'android:icon' attribute: attribute value reference does not exist
+el-zh-HK:'Smart Task Manager'
+application-label-zh-TW:'Smart Task Manager'
+application-label-zu:'Smart Task Manager'
+===================
+END_TIME: 2026-12-11 18:50:19.536
+END_TIME-NANOS: 2026-12-11 18:50:19.536779400
+DURATION: 206ms
+EXIT CODE: 1

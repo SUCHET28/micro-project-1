@@ -1,0 +1,114 @@
+[
+    {
+        "merged": "com.example.smarttaskmanager.app-debug-31:/drawable_ic_delete.xml.flat",
+        "source": "com.example.smarttaskmanager.app-main-33:/drawable/ic_delete.xml"
+    },
+    {
+        "merged": "com.example.smarttaskmanager.app-debug-31:/layout_item_category.xml.flat",
+        "source": "com.example.smarttaskmanager.app-main-33:/layout/item_category.xml"
+    },
+    {
+        "merged": "com.example.smarttaskmanager.app-debug-31:/layout_activity_main.xml.flat",
+        "source": "com.example.smarttaskmanager.app-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.smarttaskmanager.app-debug-31:/menu_dashboard_menu.xml.flat",
+        "source": "com.example.smarttaskmanager.app-main-33:/menu/dashboard_menu.xml"
+    },
+    {
+        "merged": "com.example.smarttaskmanager.app-debug-31:/drawable_ic_add.xml.flat",
+        "source": "com.example.smarttaskmanager.app-main-33:/drawable/ic_add.xml"
+    },
+    {
+        "merged": "com.example.smarttaskmanager.app-debug-31:/drawable_ic_settings.xml.flat",
+        "source": "com.example.smarttaskmanager.app-main-33:/drawable/ic_settings.xml"
+    },
+    {
+        "merged": "com.example.smarttaskmanager.app-debug-31:/layout_activity_task_details.xml.flat",
+        "source": "com.example.smarttaskmanager.app-main-33:/layout/activity_task_details.xml"
+    },
+    {
+        "merged": "com.example.smarttaskmanager.app-debug-31:/drawable_ic_alarm.xml.flat",
+        "source": "com.example.smarttaskmanager.app-main-33:/drawable/ic_alarm.xml"
+    },
+    {
+        "merged": "com.example.smarttaskmanager.app-debug-31:/layout_item_task.xml.flat",
+        "source": "com.example.smarttaskmanager.app-main-33:/layout/item_task.xml"
+    },
+    {
+        "merged": "com.example.smarttaskmanager.app-debug-31:/drawable_ic_calendar.xml.flat",
+        "source": "com.example.smarttaskmanager.app-main-33:/drawable/ic_calendar.xml"
+    },
+    {
+        "merged": "com.example.smarttaskmanager.app-debug-31:/drawable_ic_sort.xml.flat",
+        "source": "com.example.smarttaskmanager.app-main-33:/drawable/ic_sort.xml"
+    },
+    {
+        "merged": "com.example.smarttaskmanager.app-debug-31:/drawable_ic_tasks.xml.flat",
+        "source": "com.example.smarttaskmanager.app-main-33:/drawable/ic_tasks.xml"
+    },
+    {
+        "merged": "com.example.smarttaskmanager.app-debug-31:/layout_activity_statistics.xml.flat",
+        "source": "com.example.smarttaskmanager.app-main-33:/layout/activity_statistics.xml"
+    },
+    {
+        "merged": "com.example.smarttaskmanager.app-debug-31:/layout_activity_calendar.xml.flat",
+        "source": "com.example.smarttaskmanager.app-main-33:/layout/activity_calendar.xml"
+    },
+    {
+        "merged": "com.example.smarttaskmanager.app-debug-31:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.example.smarttaskmanager.app-main-33:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.example.smarttaskmanager.app-debug-31:/drawable_bg_dot.xml.flat",
+        "source": "com.example.smarttaskmanager.app-main-33:/drawable/bg_dot.xml"
+    },
+    {
+        "merged": "com.example.smarttaskmanager.app-debug-31:/drawable_ic_edit.xml.flat",
+        "source": "com.example.smarttaskmanager.app-main-33:/drawable/ic_edit.xml"
+    },
+    {
+        "merged": "com.example.smarttaskmanager.app-debug-31:/layout_activity_add_task.xml.flat",
+        "source": "com.example.smarttaskmanager.app-main-33:/layout/activity_add_task.xml"
+    },
+    {
+        "merged": "com.example.smarttaskmanager.app-debug-31:/layout_item_calendar_day.xml.flat",
+        "source": "com.example.smarttaskmanager.app-main-33:/layout/item_calendar_day.xml"
+    },
+    {
+        "merged": "com.example.smarttaskmanager.app-debug-31:/layout_dialog_manage_categories.xml.flat",
+        "source": "com.example.smarttaskmanager.app-main-33:/layout/dialog_manage_categories.xml"
+    },
+    {
+        "merged": "com.example.smarttaskmanager.app-debug-31:/drawable_ic_chevron_left.xml.flat",
+        "source": "com.example.smarttaskmanager.app-main-33:/drawable/ic_chevron_left.xml"
+    },
+    {
+        "merged": "com.example.smarttaskmanager.app-debug-31:/drawable_ic_dashboard.xml.flat",
+        "source": "com.example.smarttaskmanager.app-main-33:/drawable/ic_dashboard.xml"
+    },
+    {
+        "merged": "com.example.smarttaskmanager.app-debug-31:/drawable_bg_badge_rounded.xml.flat",
+        "source": "com.example.smarttaskmanager.app-main-33:/drawable/bg_badge_rounded.xml"
+    },
+    {
+        "merged": "com.example.smarttaskmanager.app-debug-31:/drawable_ic_stats.xml.flat",
+        "source": "com.example.smarttaskmanager.app-main-33:/drawable/ic_stats.xml"
+    },
+    {
+        "merged": "com.example.smarttaskmanager.app-debug-31:/layout_activity_task_list.xml.flat",
+        "source": "com.example.smarttaskmanager.app-main-33:/layout/activity_task_list.xml"
+    },
+    {
+        "merged": "com.example.smarttaskmanager.app-debug-31:/drawable_ic_chevron_right.xml.flat",
+        "source": "com.example.smarttaskmanager.app-main-33:/drawable/ic_chevron_right.xml"
+    },
+    {
+        "merged": "com.example.smarttaskmanager.app-debug-31:/layout_activity_settings.xml.flat",
+        "source": "com.example.smarttaskmanager.app-main-33:/layout/activity_settings.xml"
+    },
+    {
+        "merged": "com.example.smarttaskmanager.app-debug-31:/menu_task_list_menu.xml.flat",
+        "source": "com.example.smarttaskmanager.app-main-33:/menu/task_list_menu.xml"
+    }
+]

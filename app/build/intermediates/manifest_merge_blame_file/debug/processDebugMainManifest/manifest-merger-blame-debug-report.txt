@@ -1,0 +1,207 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.smarttaskmanager"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+7-->INJECTED
+8        android:minSdkVersion="26"
+8-->INJECTED
+9        android:targetSdkVersion="36" />
+9-->INJECTED
+10
+11    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+11-->D:\micro-project 1\app\src\main\AndroidManifest.xml:4:5-77
+11-->D:\micro-project 1\app\src\main\AndroidManifest.xml:4:22-74
+12    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+12-->D:\micro-project 1\app\src\main\AndroidManifest.xml:5:5-79
+12-->D:\micro-project 1\app\src\main\AndroidManifest.xml:5:22-76
+13    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+13-->D:\micro-project 1\app\src\main\AndroidManifest.xml:6:5-81
+13-->D:\micro-project 1\app\src\main\AndroidManifest.xml:6:22-78
+14
+15    <permission
+15-->[androidx.core:core:1.13.0] C:\Users\V SUCHET\.gradle\caches\9.4.1\transforms\c4a03f185e1d4c78cbf19f382c5c49c1\transformed\core-1.13.0\AndroidManifest.xml:22:5-24:47
+16        android:name="com.example.smarttaskmanager.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+16-->[androidx.core:core:1.13.0] C:\Users\V SUCHET\.gradle\caches\9.4.1\transforms\c4a03f185e1d4c78cbf19f382c5c49c1\transformed\core-1.13.0\AndroidManifest.xml:23:9-81
+17        android:protectionLevel="signature" />
+17-->[androidx.core:core:1.13.0] C:\Users\V SUCHET\.gradle\caches\9.4.1\transforms\c4a03f185e1d4c78cbf19f382c5c49c1\transformed\core-1.13.0\AndroidManifest.xml:24:9-44
+18
+19    <uses-permission android:name="com.example.smarttaskmanager.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+19-->[androidx.core:core:1.13.0] C:\Users\V SUCHET\.gradle\caches\9.4.1\transforms\c4a03f185e1d4c78cbf19f382c5c49c1\transformed\core-1.13.0\AndroidManifest.xml:26:5-97
+19-->[androidx.core:core:1.13.0] C:\Users\V SUCHET\.gradle\caches\9.4.1\transforms\c4a03f185e1d4c78cbf19f382c5c49c1\transformed\core-1.13.0\AndroidManifest.xml:26:22-94
+20
+21    <application
+21-->D:\micro-project 1\app\src\main\AndroidManifest.xml:8:5-67:19
+22        android:allowBackup="true"
+22-->D:\micro-project 1\app\src\main\AndroidManifest.xml:9:9-35
+23        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+23-->[androidx.core:core:1.13.0] C:\Users\V SUCHET\.gradle\caches\9.4.1\transforms\c4a03f185e1d4c78cbf19f382c5c49c1\transformed\core-1.13.0\AndroidManifest.xml:28:18-86
+24        android:debuggable="true"
+25        android:extractNativeLibs="false"
+25-->INJECTED
+26        android:icon="@android:drawable/sym_def_app_icon"
+26-->D:\micro-project 1\app\src\main\AndroidManifest.xml:10:9-58
+27        android:label="@string/app_name"
+27-->D:\micro-project 1\app\src\main\AndroidManifest.xml:11:9-41
+28        android:roundIcon="@android:drawable/sym_def_app_icon"
+28-->D:\micro-project 1\app\src\main\AndroidManifest.xml:12:9-63
+29        android:supportsRtl="true"
+29-->D:\micro-project 1\app\src\main\AndroidManifest.xml:13:9-35
+30        android:theme="@style/Theme.SmartTaskManager" >
+30-->D:\micro-project 1\app\src\main\AndroidManifest.xml:14:9-54
+31        <activity
+31-->D:\micro-project 1\app\src\main\AndroidManifest.xml:16:9-23:20
+32            android:name="com.example.smarttaskmanager.MainActivity"
+32-->D:\micro-project 1\app\src\main\AndroidManifest.xml:17:13-41
+33            android:exported="true" >
+33-->D:\micro-project 1\app\src\main\AndroidManifest.xml:18:13-36
+34            <intent-filter>
+34-->D:\micro-project 1\app\src\main\AndroidManifest.xml:19:13-22:29
+35                <action android:name="android.intent.action.MAIN" />
+35-->D:\micro-project 1\app\src\main\AndroidManifest.xml:20:17-69
+35-->D:\micro-project 1\app\src\main\AndroidManifest.xml:20:25-66
+36
+37                <category android:name="android.intent.category.LAUNCHER" />
+37-->D:\micro-project 1\app\src\main\AndroidManifest.xml:21:17-77
+37-->D:\micro-project 1\app\src\main\AndroidManifest.xml:21:27-74
+38            </intent-filter>
+39        </activity>
+40        <activity
+40-->D:\micro-project 1\app\src\main\AndroidManifest.xml:25:9-27:40
+41            android:name="com.example.smarttaskmanager.TaskListActivity"
+41-->D:\micro-project 1\app\src\main\AndroidManifest.xml:26:13-45
+42            android:exported="false" />
+42-->D:\micro-project 1\app\src\main\AndroidManifest.xml:27:13-37
+43        <activity
+43-->D:\micro-project 1\app\src\main\AndroidManifest.xml:29:9-31:40
+44            android:name="com.example.smarttaskmanager.AddTaskActivity"
+44-->D:\micro-project 1\app\src\main\AndroidManifest.xml:30:13-44
+45            android:exported="false" />
+45-->D:\micro-project 1\app\src\main\AndroidManifest.xml:31:13-37
+46        <activity
+46-->D:\micro-project 1\app\src\main\AndroidManifest.xml:33:9-35:40
+47            android:name="com.example.smarttaskmanager.TaskDetailsActivity"
+47-->D:\micro-project 1\app\src\main\AndroidManifest.xml:34:13-48
+48            android:exported="false" />
+48-->D:\micro-project 1\app\src\main\AndroidManifest.xml:35:13-37
+49        <activity
+49-->D:\micro-project 1\app\src\main\AndroidManifest.xml:37:9-39:40
+50            android:name="com.example.smarttaskmanager.CalendarActivity"
+50-->D:\micro-project 1\app\src\main\AndroidManifest.xml:38:13-45
+51            android:exported="false" />
+51-->D:\micro-project 1\app\src\main\AndroidManifest.xml:39:13-37
+52        <activity
+52-->D:\micro-project 1\app\src\main\AndroidManifest.xml:41:9-43:40
+53            android:name="com.example.smarttaskmanager.StatisticsActivity"
+53-->D:\micro-project 1\app\src\main\AndroidManifest.xml:42:13-47
+54            android:exported="false" />
+54-->D:\micro-project 1\app\src\main\AndroidManifest.xml:43:13-37
+55        <activity
+55-->D:\micro-project 1\app\src\main\AndroidManifest.xml:45:9-47:40
+56            android:name="com.example.smarttaskmanager.SettingsActivity"
+56-->D:\micro-project 1\app\src\main\AndroidManifest.xml:46:13-45
+57            android:exported="false" />
+57-->D:\micro-project 1\app\src\main\AndroidManifest.xml:47:13-37
+58
+59        <receiver
+59-->D:\micro-project 1\app\src\main\AndroidManifest.xml:49:9-51:40
+60            android:name="com.example.smarttaskmanager.receiver.ReminderReceiver"
+60-->D:\micro-project 1\app\src\main\AndroidManifest.xml:50:13-54
+61            android:exported="false" />
+61-->D:\micro-project 1\app\src\main\AndroidManifest.xml:51:13-37
+62        <receiver
+62-->D:\micro-project 1\app\src\main\AndroidManifest.xml:53:9-55:40
+63            android:name="com.example.smarttaskmanager.receiver.ReminderActionReceiver"
+63-->D:\micro-project 1\app\src\main\AndroidManifest.xml:54:13-60
+64            android:exported="false" />
+64-->D:\micro-project 1\app\src\main\AndroidManifest.xml:55:13-37
+65        <receiver
+65-->D:\micro-project 1\app\src\main\AndroidManifest.xml:57:9-65:20
+66            android:name="com.example.smarttaskmanager.receiver.BootReceiver"
+66-->D:\micro-project 1\app\src\main\AndroidManifest.xml:58:13-50
+67            android:exported="true" >
+67-->D:\micro-project 1\app\src\main\AndroidManifest.xml:59:13-36
+68            <intent-filter>
+68-->D:\micro-project 1\app\src\main\AndroidManifest.xml:60:13-64:29
+69                <action android:name="android.intent.action.BOOT_COMPLETED" />
+69-->D:\micro-project 1\app\src\main\AndroidManifest.xml:61:17-79
+69-->D:\micro-project 1\app\src\main\AndroidManifest.xml:61:25-76
+70                <action android:name="android.intent.action.TIME_SET" />
+70-->D:\micro-project 1\app\src\main\AndroidManifest.xml:62:17-73
+70-->D:\micro-project 1\app\src\main\AndroidManifest.xml:62:25-70
+71                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+71-->D:\micro-project 1\app\src\main\AndroidManifest.xml:63:17-81
+71-->D:\micro-project 1\app\src\main\AndroidManifest.xml:63:25-78
+72            </intent-filter>
+73        </receiver>
+74
+75        <provider
+75-->[androidx.emoji2:emoji2:1.3.0] C:\Users\V SUCHET\.gradle\caches\9.4.1\transforms\bf57c1bae370bb20378492ec05ef0e3a\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+76            android:name="androidx.startup.InitializationProvider"
+76-->[androidx.emoji2:emoji2:1.3.0] C:\Users\V SUCHET\.gradle\caches\9.4.1\transforms\bf57c1bae370bb20378492ec05ef0e3a\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+77            android:authorities="com.example.smarttaskmanager.androidx-startup"
+77-->[androidx.emoji2:emoji2:1.3.0] C:\Users\V SUCHET\.gradle\caches\9.4.1\transforms\bf57c1bae370bb20378492ec05ef0e3a\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+78            android:exported="false" >
+78-->[androidx.emoji2:emoji2:1.3.0] C:\Users\V SUCHET\.gradle\caches\9.4.1\transforms\bf57c1bae370bb20378492ec05ef0e3a\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+79            <meta-data
+79-->[androidx.emoji2:emoji2:1.3.0] C:\Users\V SUCHET\.gradle\caches\9.4.1\transforms\bf57c1bae370bb20378492ec05ef0e3a\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+80                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+80-->[androidx.emoji2:emoji2:1.3.0] C:\Users\V SUCHET\.gradle\caches\9.4.1\transforms\bf57c1bae370bb20378492ec05ef0e3a\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+81                android:value="androidx.startup" />
+81-->[androidx.emoji2:emoji2:1.3.0] C:\Users\V SUCHET\.gradle\caches\9.4.1\transforms\bf57c1bae370bb20378492ec05ef0e3a\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+82            <meta-data
+82-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\V SUCHET\.gradle\caches\9.4.1\transforms\fab4a769fdedd20ebba8af618d054b28\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+83                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+83-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\V SUCHET\.gradle\caches\9.4.1\transforms\fab4a769fdedd20ebba8af618d054b28\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+84                android:value="androidx.startup" />
+84-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\V SUCHET\.gradle\caches\9.4.1\transforms\fab4a769fdedd20ebba8af618d054b28\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+85            <meta-data
+85-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\V SUCHET\.gradle\caches\9.4.1\transforms\29d2fcb8a1cb32b17a6ac26018cda434\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+86                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+86-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\V SUCHET\.gradle\caches\9.4.1\transforms\29d2fcb8a1cb32b17a6ac26018cda434\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+87                android:value="androidx.startup" />
+87-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\V SUCHET\.gradle\caches\9.4.1\transforms\29d2fcb8a1cb32b17a6ac26018cda434\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+88        </provider>
+89
+90        <receiver
+90-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\V SUCHET\.gradle\caches\9.4.1\transforms\29d2fcb8a1cb32b17a6ac26018cda434\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+91            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+91-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\V SUCHET\.gradle\caches\9.4.1\transforms\29d2fcb8a1cb32b17a6ac26018cda434\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+92            android:directBootAware="false"
+92-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\V SUCHET\.gradle\caches\9.4.1\transforms\29d2fcb8a1cb32b17a6ac26018cda434\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+93            android:enabled="true"
+93-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\V SUCHET\.gradle\caches\9.4.1\transforms\29d2fcb8a1cb32b17a6ac26018cda434\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+94            android:exported="true"
+94-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\V SUCHET\.gradle\caches\9.4.1\transforms\29d2fcb8a1cb32b17a6ac26018cda434\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+95            android:permission="android.permission.DUMP" >
+95-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\V SUCHET\.gradle\caches\9.4.1\transforms\29d2fcb8a1cb32b17a6ac26018cda434\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+96            <intent-filter>
+96-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\V SUCHET\.gradle\caches\9.4.1\transforms\29d2fcb8a1cb32b17a6ac26018cda434\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+97                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+97-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\V SUCHET\.gradle\caches\9.4.1\transforms\29d2fcb8a1cb32b17a6ac26018cda434\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+97-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\V SUCHET\.gradle\caches\9.4.1\transforms\29d2fcb8a1cb32b17a6ac26018cda434\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+98            </intent-filter>
+99            <intent-filter>
+99-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\V SUCHET\.gradle\caches\9.4.1\transforms\29d2fcb8a1cb32b17a6ac26018cda434\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+100                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+100-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\V SUCHET\.gradle\caches\9.4.1\transforms\29d2fcb8a1cb32b17a6ac26018cda434\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+100-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\V SUCHET\.gradle\caches\9.4.1\transforms\29d2fcb8a1cb32b17a6ac26018cda434\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+101            </intent-filter>
+102            <intent-filter>
+102-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\V SUCHET\.gradle\caches\9.4.1\transforms\29d2fcb8a1cb32b17a6ac26018cda434\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+103                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+103-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\V SUCHET\.gradle\caches\9.4.1\transforms\29d2fcb8a1cb32b17a6ac26018cda434\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+103-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\V SUCHET\.gradle\caches\9.4.1\transforms\29d2fcb8a1cb32b17a6ac26018cda434\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+104            </intent-filter>
+105            <intent-filter>
+105-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\V SUCHET\.gradle\caches\9.4.1\transforms\29d2fcb8a1cb32b17a6ac26018cda434\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+106                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+106-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\V SUCHET\.gradle\caches\9.4.1\transforms\29d2fcb8a1cb32b17a6ac26018cda434\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+106-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\V SUCHET\.gradle\caches\9.4.1\transforms\29d2fcb8a1cb32b17a6ac26018cda434\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
+107            </intent-filter>
+108        </receiver>
+109    </application>
+110
+111</manifest>

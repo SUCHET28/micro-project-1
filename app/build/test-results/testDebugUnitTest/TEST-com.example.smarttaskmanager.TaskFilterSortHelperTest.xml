@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.smarttaskmanager.TaskFilterSortHelperTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-11T13:13:56.479Z" hostname="LAPTOP-RCNTDR60" time="0.012">
+  <properties/>
+  <testcase name="filterByCategoryPriorityStatusAndOverdue" classname="com.example.smarttaskmanager.TaskFilterSortHelperTest" time="0.007"/>
+  <testcase name="filterBySearchTitle_returnsMatching" classname="com.example.smarttaskmanager.TaskFilterSortHelperTest" time="0.001"/>
+  <testcase name="sortByPriorityAndNewest" classname="com.example.smarttaskmanager.TaskFilterSortHelperTest" time="0.004"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

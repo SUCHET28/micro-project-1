@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.smarttaskmanager.DateUtilsTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-11T13:13:56.433Z" hostname="LAPTOP-RCNTDR60" time="0.036">
+  <properties/>
+  <testcase name="isOverdue_respectsCompletionAndDate" classname="com.example.smarttaskmanager.DateUtilsTest" time="0.014"/>
+  <testcase name="parseDateTimeMillis_validAndInvalid" classname="com.example.smarttaskmanager.DateUtilsTest" time="0.001"/>
+  <testcase name="formatDisplayTime_respects12hAnd24h" classname="com.example.smarttaskmanager.DateUtilsTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

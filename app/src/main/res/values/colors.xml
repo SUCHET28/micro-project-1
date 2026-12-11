@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand & Accent -->
+    <color name="color_primary">#4F46E5</color>
+    <color name="color_primary_dark">#3730A3</color>
+    <color name="color_primary_container">#EEF2FF</color>
+    <color name="color_on_primary">#FFFFFF</color>
+    <color name="color_secondary">#0D9488</color>
+    <color name="color_secondary_container">#CCFBF1</color>
+
+    <!-- Surfaces & Backgrounds (Light) -->
+    <color name="bg_screen">#F8FAFC</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="bg_card_elevated">#FFFFFF</color>
+    <color name="bg_chip">#F1F5F9</color>
+    <color name="divider">#E2E8F0</color>
+
+    <!-- Text (Light) -->
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="text_muted">#94A3B8</color>
+
+    <!-- Priority Colors -->
+    <color name="priority_high">#E53935</color>
+    <color name="priority_high_bg">#FFEBEE</color>
+    <color name="priority_medium">#FB8C00</color>
+    <color name="priority_medium_bg">#FFF3E0</color>
+    <color name="priority_low">#43A047</color>
+    <color name="priority_low_bg">#E8F5E9</color>
+
+    <!-- Status Colors -->
+    <color name="status_pending">#64748B</color>
+    <color name="status_in_progress">#2563EB</color>
+    <color name="status_completed">#16A34A</color>
+    <color name="status_overdue">#DC2626</color>
+    <color name="status_overdue_bg">#FEF2F2</color>
+
+    <!-- Calendar -->
+    <color name="calendar_selected_bg">#4F46E5</color>
+    <color name="calendar_today_ring">#0D9488</color>
+    <color name="calendar_task_dot">#4F46E5</color>
+</resources>

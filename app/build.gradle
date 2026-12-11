@@ -40,3 +40,32 @@ dependencies {
     androidTestImplementation 'androidx.test.ext:junit:1.2.1'
     androidTestImplementation 'androidx.test.espresso:espresso-core:3.6.1'
 }
+
+tasks.register('syncIdeLibs', Copy) {
+    def classesAttr = Attribute.of('artifactType', String)
+    def copySpec = it
+    ['debugCompileClasspath', 'debugUnitTestCompileClasspath', 'debugAndroidTestCompileClasspath'].each { cfgName ->
+        def cfg = configurations.findByName(cfgName)
+        if (cfg != null) {
+            from(cfg.incoming.artifactView {
+                lenient = true
+                attributes {
+                    attribute(classesAttr, 'android-classes-jar')
+                }
+            }.files)
+            from(cfg.incoming.artifactView {
+                lenient = true
+                attributes {
+                    attribute(classesAttr, 'jar')
+                }
+            }.files)
+        }
+    }
+    into layout.buildDirectory.dir('ide-libs')
+    duplicatesStrategy = DuplicatesStrategy.INCLUDE
+    rename { String fileName ->
+        // Avoid colliding classes.jar names from multiple AARs
+        return fileName == 'classes.jar' ? "${UUID.randomUUID().toString().substring(0, 8)}-classes.jar" : fileName
+    }
+}
+

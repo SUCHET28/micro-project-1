@@ -1,0 +1,14 @@
+{
+  "java.import.gradle.enabled": false,
+  "java.configuration.updateBuildConfiguration": "disabled",
+  "java.project.sourcePaths": [
+    "app/src/main/java",
+    "app/src/test/java",
+    "app/src/androidTest/java"
+  ],
+  "java.project.referencedLibraries": [
+    "C:/Users/V SUCHET/AppData/Local/Android/Sdk/platforms/android-37.0/android.jar",
+    "app/build/intermediates/compile_r_class_jar/debug/generateDebugRFile/R.jar",
+    "app/build/ide-libs/**/*.jar"
+  ]
+}

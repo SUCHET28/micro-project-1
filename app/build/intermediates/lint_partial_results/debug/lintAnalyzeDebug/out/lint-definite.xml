@@ -1,0 +1,1156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 9.2.1" type="incidents">
+
+    <incident
+        id="OldTargetApi"
+        severity="warning"
+        message="Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the `android.os.Build.VERSION_CODES` javadoc for details.">
+        <fix-replace
+            description="Update targetSdkVersion to 37"
+            oldString="36"
+            replacement="37"
+            priority="0"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="12"
+            column="9"
+            startOffset="219"
+            endLine="12"
+            endColumn="21"
+            endOffset="231"/>
+    </incident>
+
+    <incident
+        id="AndroidGradlePluginVersion"
+        severity="warning"
+        message="A newer version of Gradle than 9.4.1 is available: 9.9.4">
+        <fix-replace
+            description="Update to 9.9.4"
+            oldString="9.4.1"
+            replacement="9.9.4"
+            priority="0"/>
+        <location
+            file="../gradle/wrapper/gradle-wrapper.properties"
+            line="3"
+            column="17"
+            startOffset="81"
+            endLine="3"
+            endColumn="80"
+            endOffset="144"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.appcompat:appcompat than 1.7.0 is available: 1.8.0">
+        <fix-replace
+            description="Change to 1.8.0"
+            family="Update versions"
+            oldString="1.7.0"
+            replacement="1.8.0"
+            priority="0"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="33"
+            column="20"
+            startOffset="718"
+            endLine="33"
+            endColumn="56"
+            endOffset="754"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of com.google.android.material:material than 1.12.0 is available: 1.14.0">
+        <fix-replace
+            description="Change to 1.14.0"
+            family="Update versions"
+            oldString="1.12.0"
+            replacement="1.14.0"
+            priority="0"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="34"
+            column="20"
+            startOffset="774"
+            endLine="34"
+            endColumn="65"
+            endOffset="819"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.constraintlayout:constraintlayout than 2.2.1 is available: 2.2.2">
+        <fix-replace
+            description="Change to 2.2.2"
+            family="Update versions"
+            oldString="2.2.1"
+            replacement="2.2.2"
+            priority="0"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="35"
+            column="20"
+            startOffset="839"
+            endLine="35"
+            endColumn="70"
+            endOffset="889"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.test.ext:junit than 1.2.1 is available: 1.3.0">
+        <fix-replace
+            description="Change to 1.3.0"
+            family="Update versions"
+            oldString="1.2.1"
+            replacement="1.3.0"
+            priority="0"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="40"
+            column="31"
+            startOffset="1081"
+            endLine="40"
+            endColumn="62"
+            endOffset="1112"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.test.espresso:espresso-core than 3.6.1 is available: 3.7.0">
+        <fix-replace
+            description="Change to 3.7.0"
+            family="Update versions"
+            oldString="3.6.1"
+            replacement="3.7.0"
+            priority="0"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="41"
+            column="31"
+            startOffset="1143"
+            endLine="41"
+            endColumn="75"
+            endOffset="1187"/>
+    </incident>
+
+    <incident
+        id="NotifyDataSetChanged"
+        severity="warning"
+        message="It will always be more efficient to use more specific change events if you can. Rely on `notifyDataSetChanged` as a last resort.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/smarttaskmanager/adapter/CalendarAdapter.java"
+            line="61"
+            column="9"
+            startOffset="1910"
+            endLine="61"
+            endColumn="31"
+            endOffset="1932"/>
+    </incident>
+
+    <incident
+        id="NotifyDataSetChanged"
+        severity="warning"
+        message="It will always be more efficient to use more specific change events if you can. Rely on `notifyDataSetChanged` as a last resort.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/smarttaskmanager/adapter/CategoryAdapter.java"
+            line="41"
+            column="9"
+            startOffset="1235"
+            endLine="41"
+            endColumn="31"
+            endOffset="1257"/>
+    </incident>
+
+    <incident
+        id="NotifyDataSetChanged"
+        severity="warning"
+        message="It will always be more efficient to use more specific change events if you can. Rely on `notifyDataSetChanged` as a last resort.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/smarttaskmanager/adapter/TaskAdapter.java"
+            line="48"
+            column="9"
+            startOffset="1513"
+            endLine="48"
+            endColumn="31"
+            endOffset="1535"/>
+    </incident>
+
+    <incident
+        id="NotifyDataSetChanged"
+        severity="warning"
+        message="It will always be more efficient to use more specific change events if you can. Rely on `notifyDataSetChanged` as a last resort.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/smarttaskmanager/adapter/TaskAdapter.java"
+            line="53"
+            column="9"
+            startOffset="1662"
+            endLine="53"
+            endColumn="31"
+            endOffset="1684"/>
+    </incident>
+
+    <incident
+        id="ObsoleteSdkInt"
+        severity="warning"
+        message="Unnecessary; `SDK_INT` is always >= 26">
+        <fix-data conditional="true"/>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/smarttaskmanager/utils/NotificationHelper.java"
+            line="33"
+            column="13"
+            startOffset="1045"
+            endLine="33"
+            endColumn="59"
+            endOffset="1091"/>
+    </incident>
+
+    <incident
+        id="DisableBaselineAlignment"
+        severity="warning"
+        message="Set `android:baselineAligned=&quot;false&quot;` on this element for better performance">
+        <fix-attribute
+            description="Set baselineAligned=&quot;false&quot;"
+            robot="true"
+            independent="true"
+            namespace="http://schemas.android.com/apk/res/android"
+            attribute="baselineAligned"
+            value="false"/>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_add_task.xml"
+            line="158"
+            column="14"
+            startOffset="6695"
+            endLine="158"
+            endColumn="26"
+            endOffset="6707"/>
+    </incident>
+
+    <incident
+        id="DisableBaselineAlignment"
+        severity="warning"
+        message="Set `android:baselineAligned=&quot;false&quot;` on this element for better performance">
+        <fix-attribute
+            description="Set baselineAligned=&quot;false&quot;"
+            robot="true"
+            independent="true"
+            namespace="http://schemas.android.com/apk/res/android"
+            attribute="baselineAligned"
+            value="false"/>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_statistics.xml"
+            line="69"
+            column="22"
+            startOffset="2951"
+            endLine="69"
+            endColumn="34"
+            endOffset="2963"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/bg_screen` with a theme that also paints a background (inferred theme is `@style/Theme.SmartTaskManager`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_add_task.xml"
+            line="6"
+            column="5"
+            startOffset="253"
+            endLine="6"
+            endColumn="42"
+            endOffset="290"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/bg_screen` with a theme that also paints a background (inferred theme is `@style/Theme.SmartTaskManager`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_calendar.xml"
+            line="6"
+            column="5"
+            startOffset="253"
+            endLine="6"
+            endColumn="42"
+            endOffset="290"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/bg_screen` with a theme that also paints a background (inferred theme is `@style/Theme.SmartTaskManager`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_main.xml"
+            line="6"
+            column="5"
+            startOffset="292"
+            endLine="6"
+            endColumn="42"
+            endOffset="329"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/bg_screen` with a theme that also paints a background (inferred theme is `@style/Theme.SmartTaskManager`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_settings.xml"
+            line="6"
+            column="5"
+            startOffset="253"
+            endLine="6"
+            endColumn="42"
+            endOffset="290"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/bg_screen` with a theme that also paints a background (inferred theme is `@style/Theme.SmartTaskManager`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_statistics.xml"
+            line="6"
+            column="5"
+            startOffset="253"
+            endLine="6"
+            endColumn="42"
+            endOffset="290"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/bg_screen` with a theme that also paints a background (inferred theme is `@style/Theme.SmartTaskManager`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_task_details.xml"
+            line="6"
+            column="5"
+            startOffset="253"
+            endLine="6"
+            endColumn="42"
+            endOffset="290"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/bg_screen` with a theme that also paints a background (inferred theme is `@style/Theme.SmartTaskManager`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_task_list.xml"
+            line="6"
+            column="5"
+            startOffset="292"
+            endLine="6"
+            endColumn="42"
+            endOffset="329"/>
+    </incident>
+
+    <incident
+        id="AlwaysShowAction"
+        severity="warning"
+        message="Prefer &quot;`ifRoom`&quot; instead of &quot;`always`&quot;">
+        <fix-replace
+            description="Replace with ifRoom"
+            oldPattern="(always)"
+            replacement="ifRoom"
+            priority="0"/>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/menu/task_list_menu.xml"
+            line="12"
+            column="9"
+            startOffset="445"
+            endLine="12"
+            endColumn="34"
+            endOffset="470"/>
+    </incident>
+
+    <incident
+        id="Autofill"
+        severity="warning"
+        message="Missing `autofillHints` attribute">
+        <fix-alternatives>
+            <fix-attribute
+                description="Set autofillHints"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="autofillHints"
+                value=""
+                point="0"
+                mark="0"/>
+            <fix-attribute
+                description="Set importantForAutofill=&quot;no&quot;"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="importantForAutofill"
+                value="no"/>
+        </fix-alternatives>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/dialog_manage_categories.xml"
+            line="14"
+            column="10"
+            startOffset="458"
+            endLine="14"
+            endColumn="18"
+            endOffset="466"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/smarttaskmanager/CalendarActivity.java"
+            line="134"
+            column="37"
+            startOffset="5294"
+            endLine="134"
+            endColumn="63"
+            endOffset="5320"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/smarttaskmanager/CalendarActivity.java"
+            line="134"
+            column="37"
+            startOffset="5294"
+            endLine="134"
+            endColumn="48"
+            endOffset="5305"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/smarttaskmanager/MainActivity.java"
+            line="148"
+            column="45"
+            startOffset="6299"
+            endLine="148"
+            endColumn="77"
+            endOffset="6331"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/smarttaskmanager/StatisticsActivity.java"
+            line="84"
+            column="40"
+            startOffset="3250"
+            endLine="84"
+            endColumn="72"
+            endOffset="3282"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/smarttaskmanager/StatisticsActivity.java"
+            line="91"
+            column="40"
+            startOffset="3737"
+            endLine="91"
+            endColumn="129"
+            endOffset="3826"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/smarttaskmanager/StatisticsActivity.java"
+            line="91"
+            column="63"
+            startOffset="3760"
+            endLine="91"
+            endColumn="69"
+            endOffset="3766"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/smarttaskmanager/StatisticsActivity.java"
+            line="91"
+            column="91"
+            startOffset="3788"
+            endLine="91"
+            endColumn="111"
+            endOffset="3808"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/smarttaskmanager/StatisticsActivity.java"
+            line="95"
+            column="41"
+            startOffset="4033"
+            endLine="95"
+            endColumn="142"
+            endOffset="4134"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/smarttaskmanager/StatisticsActivity.java"
+            line="95"
+            column="65"
+            startOffset="4057"
+            endLine="95"
+            endColumn="71"
+            endOffset="4063"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/smarttaskmanager/StatisticsActivity.java"
+            line="95"
+            column="94"
+            startOffset="4086"
+            endLine="95"
+            endColumn="123"
+            endOffset="4115"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/smarttaskmanager/StatisticsActivity.java"
+            line="99"
+            column="42"
+            startOffset="4347"
+            endLine="99"
+            endColumn="142"
+            endOffset="4447"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/smarttaskmanager/StatisticsActivity.java"
+            line="99"
+            column="67"
+            startOffset="4372"
+            endLine="99"
+            endColumn="73"
+            endOffset="4378"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/smarttaskmanager/StatisticsActivity.java"
+            line="99"
+            column="97"
+            startOffset="4402"
+            endLine="99"
+            endColumn="122"
+            endOffset="4427"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/smarttaskmanager/StatisticsActivity.java"
+            line="111"
+            column="27"
+            startOffset="4839"
+            endLine="111"
+            endColumn="51"
+            endOffset="4863"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/smarttaskmanager/StatisticsActivity.java"
+            line="123"
+            column="27"
+            startOffset="5344"
+            endLine="123"
+            endColumn="80"
+            endOffset="5397"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/smarttaskmanager/StatisticsActivity.java"
+            line="123"
+            column="70"
+            startOffset="5387"
+            endLine="123"
+            endColumn="80"
+            endOffset="5397"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/smarttaskmanager/TaskDetailsActivity.java"
+            line="114"
+            column="33"
+            startOffset="4163"
+            endLine="114"
+            endColumn="55"
+            endOffset="4185"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/smarttaskmanager/TaskDetailsActivity.java"
+            line="114"
+            column="44"
+            startOffset="4174"
+            endLine="114"
+            endColumn="55"
+            endOffset="4185"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/smarttaskmanager/TaskDetailsActivity.java"
+            line="137"
+            column="38"
+            startOffset="5525"
+            endLine="138"
+            endColumn="90"
+            endOffset="5627"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/smarttaskmanager/TaskDetailsActivity.java"
+            line="137"
+            column="38"
+            startOffset="5525"
+            endLine="137"
+            endColumn="50"
+            endOffset="5537"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/smarttaskmanager/TaskDetailsActivity.java"
+            line="140"
+            column="38"
+            startOffset="5684"
+            endLine="140"
+            endColumn="54"
+            endOffset="5700"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/smarttaskmanager/TaskDetailsActivity.java"
+            line="145"
+            column="35"
+            startOffset="5879"
+            endLine="145"
+            endColumn="63"
+            endOffset="5907"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Previous month&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_calendar.xml"
+            line="52"
+            column="29"
+            startOffset="2164"
+            endLine="52"
+            endColumn="72"
+            endOffset="2207"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;December 2026&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_calendar.xml"
+            line="62"
+            column="29"
+            startOffset="2686"
+            endLine="62"
+            endColumn="57"
+            endOffset="2714"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Next month&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_calendar.xml"
+            line="72"
+            column="29"
+            startOffset="3219"
+            endLine="72"
+            endColumn="68"
+            endOffset="3258"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Sun&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_calendar.xml"
+            line="84"
+            column="150"
+            startOffset="3890"
+            endLine="84"
+            endColumn="168"
+            endOffset="3908"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Mon&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_calendar.xml"
+            line="85"
+            column="150"
+            startOffset="4148"
+            endLine="85"
+            endColumn="168"
+            endOffset="4166"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Tue&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_calendar.xml"
+            line="86"
+            column="150"
+            startOffset="4406"
+            endLine="86"
+            endColumn="168"
+            endOffset="4424"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Wed&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_calendar.xml"
+            line="87"
+            column="150"
+            startOffset="4664"
+            endLine="87"
+            endColumn="168"
+            endOffset="4682"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Thu&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_calendar.xml"
+            line="88"
+            column="150"
+            startOffset="4922"
+            endLine="88"
+            endColumn="168"
+            endOffset="4940"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Fri&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_calendar.xml"
+            line="89"
+            column="150"
+            startOffset="5180"
+            endLine="89"
+            endColumn="168"
+            endOffset="5198"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Sat&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_calendar.xml"
+            line="90"
+            column="150"
+            startOffset="5438"
+            endLine="90"
+            endColumn="168"
+            endOffset="5456"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;0&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_main.xml"
+            line="75"
+            column="33"
+            startOffset="3349"
+            endLine="75"
+            endColumn="49"
+            endOffset="3365"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;0&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_main.xml"
+            line="107"
+            column="33"
+            startOffset="5009"
+            endLine="107"
+            endColumn="49"
+            endOffset="5025"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;0&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_main.xml"
+            line="146"
+            column="33"
+            startOffset="6958"
+            endLine="146"
+            endColumn="49"
+            endOffset="6974"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;0&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_main.xml"
+            line="178"
+            column="33"
+            startOffset="8621"
+            endLine="178"
+            endColumn="49"
+            endOffset="8637"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;0%&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_main.xml"
+            line="218"
+            column="33"
+            startOffset="10618"
+            endLine="218"
+            endColumn="50"
+            endOffset="10635"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;0%&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_statistics.xml"
+            line="45"
+            column="25"
+            startOffset="1763"
+            endLine="45"
+            endColumn="42"
+            endOffset="1780"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;0&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_statistics.xml"
+            line="86"
+            column="33"
+            startOffset="3800"
+            endLine="86"
+            endColumn="49"
+            endOffset="3816"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;0&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_statistics.xml"
+            line="110"
+            column="33"
+            startOffset="5028"
+            endLine="110"
+            endColumn="49"
+            endOffset="5044"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;0&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_statistics.xml"
+            line="134"
+            column="33"
+            startOffset="6256"
+            endLine="134"
+            endColumn="49"
+            endOffset="6272"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;0 of 0 completed today&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_statistics.xml"
+            line="176"
+            column="25"
+            startOffset="8243"
+            endLine="176"
+            endColumn="62"
+            endOffset="8280"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;0 of 0 completed this week&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_statistics.xml"
+            line="205"
+            column="25"
+            startOffset="9715"
+            endLine="205"
+            endColumn="66"
+            endOffset="9756"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;0 of 0 completed this month&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_statistics.xml"
+            line="234"
+            column="25"
+            startOffset="11192"
+            endLine="234"
+            endColumn="67"
+            endOffset="11234"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;High&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_task_details.xml"
+            line="52"
+            column="29"
+            startOffset="2165"
+            endLine="52"
+            endColumn="48"
+            endOffset="2184"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Work&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_task_details.xml"
+            line="64"
+            column="29"
+            startOffset="2803"
+            endLine="64"
+            endColumn="48"
+            endOffset="2822"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Pending&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_task_details.xml"
+            line="76"
+            column="29"
+            startOffset="3456"
+            endLine="76"
+            endColumn="51"
+            endOffset="3478"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;1&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/item_calendar_day.xml"
+            line="14"
+            column="9"
+            startOffset="443"
+            endLine="14"
+            endColumn="25"
+            endOffset="459"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Edit category&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/item_category.xml"
+            line="23"
+            column="9"
+            startOffset="823"
+            endLine="23"
+            endColumn="51"
+            endOffset="865"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Delete category&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/item_category.xml"
+            line="32"
+            column="9"
+            startOffset="1163"
+            endLine="32"
+            endColumn="53"
+            endOffset="1207"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Work&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/item_task.xml"
+            line="64"
+            column="25"
+            startOffset="2594"
+            endLine="64"
+            endColumn="44"
+            endOffset="2613"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;2026-12-12 10:00&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/item_task.xml"
+            line="73"
+            column="25"
+            startOffset="3016"
+            endLine="73"
+            endColumn="56"
+            endOffset="3047"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Reminder&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/item_task.xml"
+            line="82"
+            column="25"
+            startOffset="3440"
+            endLine="82"
+            endColumn="62"
+            endOffset="3477"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;High&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/item_task.xml"
+            line="97"
+            column="17"
+            startOffset="4104"
+            endLine="97"
+            endColumn="36"
+            endOffset="4123"/>
+    </incident>
+
+</incidents>

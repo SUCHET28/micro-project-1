@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 9.2.1" type="partial_results">
+    <map id="NotificationPermission">
+        <entry
+            name="source"
+            boolean="true"/>
+    </map>
+    <map id="ScheduleExactAlarm">
+        <entry
+            name="ChecksExactAlarmPermission"
+            boolean="true"/>
+    </map>
+    <map id="UnsafeIntentLaunch">
+            <map id="unprotected">
+                <entry
+                    name="com.example.smarttaskmanager.MainActivity"
+                    boolean="true"/>
+                <entry
+                    name="com.example.smarttaskmanager.receiver.BootReceiver"
+                    boolean="true"/>
+            </map>
+    </map>
+    <map id="UnusedResources">
+        <location id="R.color.bg_card_elevated"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/colors.xml"
+            line="14"
+            column="12"
+            startOffset="541"
+            endLine="14"
+            endColumn="35"
+            endOffset="564"/>
+        <location id="R.color.color_primary_container"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/colors.xml"
+            line="6"
+            column="12"
+            startOffset="191"
+            endLine="6"
+            endColumn="42"
+            endOffset="221"/>
+        <location id="R.color.color_secondary_container"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/colors.xml"
+            line="9"
+            column="12"
+            startOffset="350"
+            endLine="9"
+            endColumn="44"
+            endOffset="382"/>
+        <location id="R.color.priority_high_bg"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/colors.xml"
+            line="25"
+            column="12"
+            startOffset="922"
+            endLine="25"
+            endColumn="35"
+            endOffset="945"/>
+        <location id="R.color.priority_low_bg"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/colors.xml"
+            line="29"
+            column="12"
+            startOffset="1123"
+            endLine="29"
+            endColumn="34"
+            endOffset="1145"/>
+        <location id="R.color.priority_medium_bg"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/colors.xml"
+            line="27"
+            column="12"
+            startOffset="1023"
+            endLine="27"
+            endColumn="37"
+            endOffset="1048"/>
+        <location id="R.color.status_overdue_bg"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/colors.xml"
+            line="36"
+            column="12"
+            startOffset="1403"
+            endLine="36"
+            endColumn="36"
+            endOffset="1427"/>
+        <location id="R.color.status_pending"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/colors.xml"
+            line="32"
+            column="12"
+            startOffset="1201"
+            endLine="32"
+            endColumn="33"
+            endOffset="1222"/>
+        <location id="R.string.filter_all"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="28"
+            column="13"
+            startOffset="1250"
+            endLine="28"
+            endColumn="30"
+            endOffset="1267"/>
+        <location id="R.string.label_reminder_datetime"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="54"
+            column="13"
+            startOffset="2559"
+            endLine="54"
+            endColumn="43"
+            endOffset="2589"/>
+        <location id="R.string.status_completed"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="47"
+            column="13"
+            startOffset="2178"
+            endLine="47"
+            endColumn="36"
+            endOffset="2201"/>
+        <location id="R.string.status_in_progress"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="46"
+            column="13"
+            startOffset="2119"
+            endLine="46"
+            endColumn="38"
+            endOffset="2144"/>
+        <location id="R.string.status_pending"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="45"
+            column="13"
+            startOffset="2068"
+            endLine="45"
+            endColumn="34"
+            endOffset="2089"/>
+        <entry
+            name="model"
+            string="attr[actionBarSize(R),selectableItemBackgroundBorderless(R)],color[bg_chip(U),calendar_task_dot(U),bg_screen(U),text_primary(U),color_primary(U),priority_high(U),priority_medium(U),priority_low(U),text_muted(U),text_secondary(U),status_overdue(U),bg_card(U),status_in_progress(U),status_completed(U),divider(U),color_secondary(U),color_primary_dark(U),color_primary_container(D),color_on_primary(U),color_secondary_container(D),bg_card_elevated(D),priority_high_bg(D),priority_medium_bg(D),priority_low_bg(D),status_pending(D),status_overdue_bg(D),calendar_selected_bg(U),calendar_today_ring(U)],drawable[bg_badge_rounded(U),bg_dot(U),ic_add(U),ic_alarm(U),ic_calendar(U),ic_chevron_left(U),ic_chevron_right(U),ic_dashboard(U),ic_delete(U),ic_edit(U),ic_settings(U),ic_sort(U),ic_stats(U),ic_tasks(U)],id[toolbar(U),tilTitle(U),etTitle(U),etDescription(U),tvManageCategories(U),spinnerCategory(U),rgPriority(U),rbHigh(U),rbMedium(U),rbLow(U),spinnerStatus(U),btnStartDate(U),btnDueDate(U),btnDueTime(U),switchReminder(U),layoutReminderPickers(U),btnReminderDate(U),btnReminderTime(U),etNotes(U),btnSaveTask(U),btnPrevMonth(U),tvMonthYear(U),btnNextMonth(U),rvCalendarGrid(U),tvSelectedDateTitle(U),tvEmptySelectedDate(U),rvSelectedDateTasks(U),tvOverdueHeader(U),rvOverdueTasks(U),rvUpcomingCalendarTasks(U),bottomNav(U),tvTotalTasks(U),tvPendingTasks(U),tvCompletedTasks(U),tvOverdueTasks(U),tvCompletionPercent(U),progressCompletion(U),btnQuickAdd(U),tvViewAllToday(U),tvEmptyToday(U),rvTodayTasks(U),tvEmptyUpcoming(U),rvUpcomingTasks(U),switchNotifications(U),spinnerDefaultReminder(U),spinnerSnoozeDuration(U),switch24Hour(U),switchDarkTheme(U),btnClearData(U),tvStatsPercent(U),progressOverall(U),tvStatsCompleted(U),tvStatsPending(U),tvStatsOverdue(U),tvDailySummary(U),progressDaily(U),tvWeeklySummary(U),progressWeekly(U),tvMonthlySummary(U),progressMonthly(U),layoutCategoryBreakdown(U),tvPriorityBadge(U),tvCategoryBadge(U),tvStatusBadge(U),tvDetailTitle(U),tvDetailDescription(U),tvDetailDates(U),tvDetailReminder(U),tvDetailNotes(U),btnToggleComplete(U),btnEditTask(U),btnDeleteTask(U),etSearch(U),chipGroupCategory(U),spinnerFilterPriority(U),spinnerFilterStatus(U),spinnerFilterDate(U),rvTasks(U),tvEmptyTasks(U),fabAddTask(U),etNewCategory(U),btnAddCategory(U),rvCategories(U),tvDayNumber(U),viewTaskDot(U),tvCategoryName(U),btnEditCategory(U),btnDeleteCategory(U),viewPriorityStrip(U),cbTaskComplete(U),tvTaskTitle(U),tvTaskCategory(U),tvTaskDue(U),ivReminderIcon(U),tvTaskPriority(U),nav_dashboard(U),nav_tasks(U),nav_calendar(U),nav_stats(U),action_settings(U),action_manage_categories(U),action_sort(U)],layout[activity_add_task(U),activity_calendar(U),activity_main(U),activity_settings(U),activity_statistics(U),activity_task_details(U),activity_task_list(U),dialog_manage_categories(U),item_calendar_day(U),item_category(U),item_task(U)],menu[bottom_nav_menu(U),dashboard_menu(U),task_list_menu(U)],string[app_name(U),add_task_title(U),task_title_hint(U),task_desc_hint(U),label_category(U),manage_categories(U),label_priority(U),priority_high(U),priority_medium(U),priority_low(U),label_status(U),label_start_date(U),select_date(U),label_due_date(U),label_due_time(U),select_time(U),enable_reminder(U),task_notes_hint(U),save_task(U),calendar_title(U),tasks_for_selected_date(U),no_tasks_for_date(U),overdue_tasks(U),upcoming_deadlines(U),dashboard_title(U),dashboard_subtitle(U),total_tasks(U),pending_tasks(U),completed_tasks(U),completion_rate(U),quick_add_task(U),todays_tasks(U),view_all(U),no_tasks_today(U),no_upcoming_tasks(U),settings_title(U),setting_notifications(U),setting_notifications_desc(U),setting_default_reminder(U),setting_snooze_duration(U),setting_time_format(U),setting_time_format_desc(U),setting_dark_theme(U),setting_dark_theme_desc(U),setting_clear_data(U),setting_clear_data_desc(U),stats_title(U),daily_summary(U),weekly_summary(U),monthly_summary(U),category_breakdown(U),task_details_title(U),mark_completed(U),edit_task(U),delete_task(U),tasks_title(U),search_tasks_hint(U),no_matching_tasks(U),category_name_hint(U),add_category(U),nav_dashboard(U),nav_tasks(U),nav_calendar(U),nav_stats(U),sort_by(U),filter_all(D),edit_task_title(U),status_pending(D),status_in_progress(D),status_completed(D),label_reminder_datetime(D),error_title_required(U),error_due_date_required(U),error_reminder_in_past(U),reopen_task(U),delete_confirm_title(U),delete_confirm_msg(U),cancel(U),confirm(U),edit_category(U),delete_category_confirm(U),clear_data_confirm_title(U),clear_data_confirm_msg(U),data_cleared(U),notification_channel_name(U),notification_channel_desc(U),action_snooze(U),action_dismiss(U),action_complete(U)],style[Theme_SmartTaskManager(U),Widget_Material3_TextInputLayout_OutlinedBox(R),Widget_Material3_Button_OutlinedButton(R),SummaryCardStyle(U),SectionHeaderText(U),Theme_Material3_DayNight_NoActionBar(R)];1e^2,1f^3,92^4^0^23^a1^5^a2^fa^a3^a4^a5^6^1e^a6^a7^7^a8^8^a9^9^aa^ab^ac^fb^ad^ae^af^b0^b1^b2,93^4^0^b3^5^fc^1^23^24^a^b4^fd^1e^b5^b^b6^c^b7^d^9d,94^4^0^9e^b8^5^b9^b^fc^ba^6^bb^e^bc^f^b6^c^bd^2^be^20^bf^fd^c0^1e^c1^b7^c2^d^9d,95^4^0^23^c3^5^fc^c4^c5^b^10^c6^1e^c7^c8^c9^ca^cb^cc^7^fb^cd^a,96^4^0^ce^5^fc^6^bd^b^2^f^bc^e^bb^c^b6^cf^11^d0^d1^d2^fd^d^9d,97^4^0^23^d3^5^fc^1e^b^10^d^d4^d5^fb^d6^7,98^4^0^9f^d7^5^fa^d8^1e^d9^b^d^9d^a1^20,99^da^db,9a^5^1f,9b^5^1^27^b^26^7,9c^fc^8^5^1e^b^21^6,9d^25^dc^2b^dd^22^de^2a^df,9e^28^c3,9f^a5^29^e0,f9^fe^6^12^14^11^4^d,fc^d^10,fd^5;;;"/>
+    </map>
+
+</incidents>
